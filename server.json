@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MukundaKatta/base64",
+  "description": "MCP server: encode/decode base64, base64url, hex, and percent-encoding.",
+  "version": "0.1.1",
+  "repository": {
+    "url": "https://github.com/MukundaKatta/base64-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/MukundaKatta/base64-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mukundakatta/base64-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
