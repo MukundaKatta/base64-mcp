@@ -23,3 +23,13 @@ in one place.
 `encoding`: `base64` | `base64url` | `hex` | `percent`. `operation`: `encode` | `decode`.
 
 MIT.
+
+## Repository Health
+
+This repository includes a dependency-free health check for core documentation, metadata, and CI wiring. Run it locally before publishing changes:
+
+```sh
+python3 scripts/check_repository_health.py
+```
+
+The same check runs in GitHub Actions on pushes and pull requests.
